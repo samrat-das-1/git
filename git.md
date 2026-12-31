@@ -9,3 +9,4 @@ C - commit
 How to command git to track my project
 1. Initialize your repo - git init -y
 2. Add file to git - git add .
+3. 
